@@ -1,4 +1,4 @@
-# serenau
+# SerenAI
 
 A new Flutter project.
 
